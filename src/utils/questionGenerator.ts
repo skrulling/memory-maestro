@@ -116,7 +116,7 @@ function generateFillInBlankQuestion(line: string, difficulty: 'easy' | 'medium'
   }
 }
 
-function generateWrongAnswers(correctWord: string, difficulty: 'easy' | 'medium' | 'hard'): string[] {
+function generateWrongAnswers(correctWord: string, _difficulty: 'easy' | 'medium' | 'hard'): string[] {
   const wrongAnswers: string[] = []
   
   // Norwegian wedding-themed wrong words that might fit

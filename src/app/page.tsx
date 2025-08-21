@@ -18,7 +18,7 @@ export default function Home() {
   const [finalScore, setFinalScore] = useState(0)
   const [totalTime, setTotalTime] = useState(0)
 
-  const handleFileUpload = (content: string, filename: string) => {
+  const handleFileUpload = (content: string, _filename: string) => {
     const parsedLyrics = parseLyrics(content)
     setLyrics(parsedLyrics)
     

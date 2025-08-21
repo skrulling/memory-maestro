@@ -50,7 +50,7 @@ export default function Results({
             <Trophy className="h-8 w-8 text-yellow-600" />
           </div>
           <CardTitle className="text-2xl">Quiz Complete!</CardTitle>
-          <p className="text-gray-600">"{songTitle}"</p>
+          <p className="text-gray-600">&quot;{songTitle}&quot;</p>
         </CardHeader>
         
         <CardContent className="space-y-6">

@@ -42,7 +42,7 @@ export default function DifficultySelector({ onSelect, songTitle }: DifficultySe
       <Card className="w-full max-w-md">
         <CardHeader className="text-center">
           <CardTitle className="text-xl">Choose Difficulty</CardTitle>
-          <p className="text-gray-600">"{songTitle}"</p>
+          <p className="text-gray-600">&quot;{songTitle}&quot;</p>
         </CardHeader>
         
         <CardContent className="space-y-3">

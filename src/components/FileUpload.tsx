@@ -106,7 +106,7 @@ export default function FileUpload({ onFileUpload }: FileUploadProps) {
           <div className="mt-6">
             <Button 
               variant="outline" 
-              onClick={() => document.querySelector('input[type="file"]')?.click()}
+              onClick={() => (document.querySelector('input[type="file"]') as HTMLInputElement)?.click()}
               className="w-full"
               disabled={isProcessing}
             >
